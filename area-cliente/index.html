@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="pt-BR" class="no-js">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Área do Cliente — BML Equipamentos</title>
+<meta name="description" content="Acesse a área do cliente da BML Equipamentos para consultar o status dos seus pedidos.">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Pular para o conteúdo</a>
+
+<header class="site-header">
+  <div class="container nav-bar">
+    <a href="../index.html" class="logo"><img src="../assets/logo/logo-metalica.png" alt="BML Equipamentos" width="180" height="100"></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Abrir menu de navegação">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </button>
+    <nav class="nav-menu" id="navMenu" aria-label="Navegação principal">
+      <a href="../sobre.html">Sobre a Empresa</a>
+      <a href="../setores.html">Setores Atendidos</a>
+      <a href="../produtos-servicos.html">Produtos e Serviços</a>
+      <a href="../diferenciais.html">Diferenciais</a>
+      <a href="../novidades.html">Novidades</a>
+      <a href="../contato.html">Contato</a>
+      <a href="../trabalhe-conosco.html">Trabalhe Conosco</a>
+      <div class="btn-group-account">
+        <a href="index.html" class="btn btn-account" aria-current="page">Área do Cliente</a>
+        <a href="../contato.html" class="btn btn-primary">Solicitar Orçamento</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Trilha de navegação">
+        <a href="../index.html">Início</a><span class="sep">/</span><span class="current" aria-current="page">Área do Cliente</span>
+      </nav>
+      <h1>Área do Cliente</h1>
+      <p class="body-lg">Consulte o status dos seus pedidos e acompanhe a produção das suas peças.</p>
+    </div>
+  </section>
+
+  <section class="section" aria-label="Login da área do cliente">
+    <div class="container">
+
+      <div class="demo-banner" role="note">
+        <span aria-hidden="true">⚠️</span>
+        <span><strong>Ambiente de demonstração:</strong> este login é apenas um protótipo de interface. Não há autenticação real nem dados de clientes reais conectados. A integração com o sistema de pedidos da BML ainda precisa ser desenvolvida.</span>
+      </div>
+
+      <div class="login-wrap">
+        <div class="login-card">
+          <h2 style="margin-bottom:var(--space-2)">Entrar</h2>
+          <p class="body-sm" style="margin-bottom:var(--space-6)">Acesse com o e-mail e senha cadastrados junto à BML Equipamentos.</p>
+
+          <form id="loginForm" novalidate>
+            <div class="form-field">
+              <label for="email">E-mail</label>
+              <input type="email" id="email" name="email" autocomplete="email" placeholder="seuemail@empresa.com.br" required aria-describedby="loginNote">
+            </div>
+            <div class="form-field">
+              <label for="senha">Senha</label>
+              <input type="password" id="senha" name="senha" autocomplete="current-password" placeholder="••••••••" required>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">Entrar</button>
+          </form>
+
+          <p class="form-hint" id="loginNote">Este é um formulário de demonstração — qualquer e-mail e senha levam ao <a href="dashboard.html">painel de exemplo</a>, sem verificação real.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-layout">
+      <div class="footer-brand">
+        <div class="logo"><img src="../assets/logo/logo-branca.png" alt="BML Equipamentos" width="180" height="100"></div>
+        <p class="footer-address">
+          Rua B, S/N, BR 476 – KM 202, Passa Dois, Parque Industrial<br>
+          CEP 83.751-244 — Lapa, Paraná — Brasil
+        </p>
+        <div class="footer-map">
+          <iframe src="https://maps.google.com/maps?q=BML%20Equipamentos%2CLapa&t=m&z=16&output=embed&iwloc=near" title="Mapa de localização da BML Equipamentos em Lapa, Paraná" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+      <nav class="footer-nav" aria-label="Links do rodapé — institucional">
+        <a href="../sobre.html">Sobre a Empresa</a>
+        <a href="../setores.html">Setores Atendidos</a>
+        <a href="../produtos-servicos.html">Produtos e Serviços</a>
+        <a href="../diferenciais.html">Diferenciais</a>
+        <a href="../novidades.html">Novidades</a>
+      </nav>
+      <nav class="footer-nav" aria-label="Links do rodapé — atendimento">
+        <a href="../contato.html">Contato</a>
+        <a href="../trabalhe-conosco.html">Trabalhe Conosco</a>
+        <a href="index.html">Área do Cliente</a>
+        <a href="../politica-qualidade.html">Política de Qualidade</a>
+        <a href="../ouvidoria.html">Ouvidoria</a>
+      </nav>
+    </div>
+    <p class="footer-bottom">© 2025 BML Equipamentos. Todos os direitos reservados. Lapa – Paraná – Brasil.</p>
+  </div>
+</footer>
+
+<script src="../assets/script.js" defer></script>
+<script>
+  document.getElementById('loginForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    window.location.href = 'dashboard.html';
+  });
+</script>
+</body>
+</html>

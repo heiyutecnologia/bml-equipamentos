@@ -1,0 +1,54 @@
+Design System — BML Equipamentos
+Base para landing page institucional, catálogo técnico e áreas internas
+Antes de detalhar, um contexto: a identidade visual da BML tem uma base clara (paleta oficial confirmada) e um universo fotográfico bem definido (equipamentos pesados, caldeiraria, ambientes fabris com contraste forte). O design system precisa refletir isso — sensação de solidez industrial, precisão técnica, sem virar frio ou hostil. Abaixo está a base proposta. Marquei com ⚠️ os pontos que são recomendação técnica e valem uma validação sua antes de fechar.
+
+1. Cores
+Paleta primária (identidade)
+Extraída diretamente do manual da marca. Estas cores são a BML e não devem ser alteradas.
+NomeHexRGBUso principalAzul Marinho#0D326813, 50, 104Cor institucional dominante — cabeçalhos, rodapé, títulos H1, botões primáriosAzul Médio#1654B022, 84, 176Destaque secundário, hover de botões, links, elementos interativosVerde BML#1F912231, 145, 34Acento pontual — CTAs de conversão, indicadores positivos, ícones-chave
+Paleta neutra (estrutura)
+Base para textos, fundos e superfícies. Também vinda do manual oficial.
+NomeHexUso principalCinza Carvão#585757Texto secundário, legendas, corpo em fundos clarosCinza Neutro#A1A09FTextos de apoio, divisores, ícones desativadosCinza Prata#D8D8D7Fundos de seção alternados, bordas suaves, cards em repouso
+Paleta de suporte ⚠️ (proposta — não está no manual oficial, precisa da sua validação)
+Como o manual atual só define 6 cores, faltam variações necessárias para uma interface completa (fundo claro, texto principal em preto real, estados de erro/sucesso/alerta). Sugestão de complemento, mantendo a linguagem BML:
+NomeHexMotivoBranco Base#FFFFFFFundo padrão de páginas e cardsOff-White#F5F6F8Fundo de seções alternadas — mais suave que branco puro sem competir com o Cinza PrataPreto Texto#1A1A1ACorpo de texto principal (melhor legibilidade que Cinza Carvão em blocos longos)Verde Escuro#166B1AHover do Verde BML em CTAsVermelho Erro#C0392BMensagens de erro em formulários (área interna)Amarelo Alerta#E6A700Avisos e status intermediários
+Regras de aplicação
+O Azul Marinho é o "chão" da marca — deve dominar áreas institucionais (hero, cabeçalho, rodapé). O Verde BML é acento raro e proposital — usar em CTAs finais ("Solicitar Orçamento") e indicadores positivos, nunca como cor de fundo dominante, para preservar impacto. Nas áreas técnicas (catálogo de máquinas, painel interno), reforçar cinzas neutros e reservar cor apenas para estados e ações.
+Contraste mínimo: todo texto deve atingir WCAG AA (4.5:1). Texto branco sobre Azul Marinho está aprovado; texto Cinza Neutro sobre branco não passa — usar Cinza Carvão ou Preto Texto para corpo.
+
+2. Tipografia
+Família recomendada ⚠️ (proposta técnica — validar preferência)
+Duas opções, dependendo do peso visual desejado:
+Opção A — IBM Plex Sans (recomendada)
+Fonte gratuita (Google Fonts), com forte identidade de engenharia. Foi desenhada pela IBM justamente para uso técnico-industrial. Combina bem com o universo fabril da BML e transmite precisão sem parecer engessada.
+Opção B — Inter + Barlow Condensed
+Inter para corpo e UI (extremamente legível em telas), Barlow Condensed para títulos grandes (dá aquele ar industrial condensado, tipo placa de equipamento). Boa alternativa se você quiser mais impacto nos títulos.
+Ambas são gratuitas, otimizadas para web e têm cobertura completa de acentuação em português.
+Hierarquia proposta (baseada em escala 1.250 — "major third")
+NívelTamanho (desktop)Tamanho (mobile)PesoUsoH148px32px700 (Bold)Título principal da página / heroH236px28px700 (Bold)Título de seçãoH328px24px600 (Semibold)Subtítulos, títulos de cardsH422px20px600 (Semibold)Títulos internos, nomes de máquinaH518px16px600 (Semibold)Rótulos de destaque, categoriasCorpo grande18px16px400 (Regular)Introduções, lead paragraphsCorpo padrão16px15px400 (Regular)Texto corrido geralCorpo pequeno14px13px400 (Regular)Legendas, descrições técnicasMicro / Label12px12px500 (Medium) + maiúsculasTags, categorias, metadados
+Regras de uso
+Altura de linha (line-height): 1.2 para títulos, 1.6 para corpo — garante respiração em blocos longos de texto técnico. Espaçamento entre letras (letter-spacing): 0 no corpo, -0.01em em títulos grandes (aperta e dá elegância), +0.05em em micro-labels maiúsculas.
+Nunca centralizar blocos longos de texto — parágrafos técnicos sempre alinhados à esquerda. Títulos podem centralizar em seções tipo hero.
+
+3. Estética — Border-radius, Sombras e Espaçamento
+Border-radius (arredondamento)
+A BML fabrica peças de precisão em metal — o design deve refletir isso com arredondamentos moderados, nunca excessivamente arredondados. Cantos vivos demais parecem brutalistas; arredondados demais parecem consumer/SaaS.
+TokenValorUsoradius-none0pxTabelas técnicas, seções full-bleedradius-sm4pxInputs, badges, tags pequenasradius-md8pxBotões, cards padrão, inputs de formulárioradius-lg12pxCards de máquina/produto, modaisradius-xl16pxBlocos de destaque, banners internosradius-full9999pxBotões pill (uso pontual), avatares
+Sombras (elevação)
+Sombras discretas, com tom neutro (não colorido). Objetivo: sugerir profundidade sem parecer flutuante.
+TokenValor CSSUsoshadow-nonenoneSeções lisas, cards em repouso planoshadow-sm0 1px 2px rgba(13, 50, 104, 0.06)Inputs em foco, cards discretosshadow-md0 4px 12px rgba(13, 50, 104, 0.08)Cards de produto, dropdownsshadow-lg0 8px 24px rgba(13, 50, 104, 0.12)Modais, tooltips, elementos flutuantesshadow-xl0 16px 40px rgba(13, 50, 104, 0.16)Elementos com destaque máximo (raro)
+⚠️ Note que usei o Azul Marinho como base da sombra (com opacidade) em vez de preto puro — dá um toque sutil de marca sem ser óbvio.
+Espaçamento — Sistema de 8px
+Base de 8px, com uma escala consistente. Todo espaçamento (padding, margin, gap) deve ser múltiplo destes valores.
+TokenValorUso típicospace-14pxEspaçamento interno de tags, gap pequeno entre ícone e textospace-28pxPadding de badges, gap entre elementos próximosspace-312pxEspaçamento entre linhas de conteúdo relacionadospace-416pxPadding padrão de botões, gap entre cards pequenosspace-624pxPadding interno de cards, gap entre blocos relacionadosspace-832pxEspaço entre subseções dentro de uma seçãospace-1248pxPadding vertical de seções em mobilespace-1664pxPadding vertical de seções em tabletspace-2496pxPadding vertical de seções em desktopspace-32128pxEspaço entre grandes blocos institucionais
+Grid e Container
+Container máximo de 1280px, com padding lateral de 24px em mobile e 48px em desktop. Grid de 12 colunas com gutter de 24px.
+
+4. Aplicação por Contexto de Uso
+Como você mencionou três públicos distintos, os componentes devem se adaptar em intensidade:
+Institucional (apresentar a empresa) — Landing page pública, "Quem Somos", clientes.
+Uso mais generoso de imagens grandes (aproveitar o excelente material fotográfico dos equipamentos), Azul Marinho dominante, tipografia com hierarquia bem marcada, espaçamentos amplos (space-24 entre seções). Objetivo: transmitir peso e credibilidade.
+Catálogo de máquinas e tecnologias — Fichas técnicas, especificações.
+Layout mais denso, tabelas ganham protagonismo, uso maior de Cinza Prata como fundo de linhas alternadas, tipografia menor no corpo (14–15px), border-radius menor (4px a 8px) para reforçar o caráter técnico. Fotos em proporções consistentes (4:3 ou 16:9), sempre com legenda em micro-label.
+Uso interno (clientes e funcionários) — Portal, área logada, formulários.
+Prioridade absoluta na legibilidade e velocidade de leitura. Cores contidas (mais cinza, menos azul saturado), sombras leves, componentes com estados bem definidos (hover, focus, disabled, error). Formulários com labels sempre visíveis (nunca só placeholder).

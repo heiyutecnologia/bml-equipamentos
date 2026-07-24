@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="pt-BR" class="no-js">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meus Pedidos — Área do Cliente — BML Equipamentos</title>
+<meta name="description" content="Painel de exemplo para consulta de status de pedidos na área do cliente da BML Equipamentos.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Pular para o conteúdo</a>
+
+<header class="site-header">
+  <div class="container nav-bar">
+    <a href="../index.html" class="logo"><img src="../assets/logo/logo-metalica.png" alt="BML Equipamentos" width="180" height="100"></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Abrir menu de navegação">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </button>
+    <nav class="nav-menu" id="navMenu" aria-label="Navegação principal">
+      <a href="../sobre.html">Sobre a Empresa</a>
+      <a href="../setores.html">Setores Atendidos</a>
+      <a href="../produtos-servicos.html">Produtos e Serviços</a>
+      <a href="../diferenciais.html">Diferenciais</a>
+      <a href="../novidades.html">Novidades</a>
+      <a href="../contato.html">Contato</a>
+      <a href="../trabalhe-conosco.html">Trabalhe Conosco</a>
+      <div class="btn-group-account">
+        <a href="index.html" class="btn btn-account" aria-current="page">Área do Cliente</a>
+        <a href="index.html" class="btn btn-outline-dark">Sair</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="section" aria-labelledby="dash-title">
+    <div class="container">
+
+      <div class="demo-banner" role="note">
+        <span aria-hidden="true">⚠️</span>
+        <span><strong>Dados fictícios — ambiente de demonstração.</strong> Os pedidos abaixo são exemplos para validação de layout e não representam clientes ou pedidos reais. A integração com o sistema real de pedidos da BML ainda precisa ser desenvolvida.</span>
+      </div>
+
+      <div class="dash-header">
+        <div>
+          <h1 id="dash-title">Meus Pedidos</h1>
+          <p class="body-sm">Cliente de exemplo: <strong>Indústria Exemplo Ltda.</strong> (dado fictício)</p>
+        </div>
+        <a href="index.html" class="btn btn-outline-dark">Sair</a>
+      </div>
+
+      <div class="orders-table-wrap">
+        <table class="orders-table">
+          <caption>Lista de pedidos de exemplo (dados fictícios)</caption>
+          <thead>
+            <tr>
+              <th scope="col">Pedido</th>
+              <th scope="col">Descrição</th>
+              <th scope="col">Data de entrada</th>
+              <th scope="col">Previsão de entrega</th>
+              <th scope="col">Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">#EX-1042</th>
+              <td>Conjunto soldado — suporte estrutural</td>
+              <td>03/06/2026</td>
+              <td>18/07/2026</td>
+              <td><span class="status-badge status-producao">Em produção</span></td>
+            </tr>
+            <tr>
+              <th scope="row">#EX-1038</th>
+              <td>Usinagem CNC — flange em aço inox</td>
+              <td>22/05/2026</td>
+              <td>10/07/2026</td>
+              <td><span class="status-badge status-aprovacao">Aguardando aprovação</span></td>
+            </tr>
+            <tr>
+              <th scope="row">#EX-1029</th>
+              <td>Estrutura metálica — plataforma industrial</td>
+              <td>02/05/2026</td>
+              <td>30/06/2026</td>
+              <td><span class="status-badge status-transporte">Em transporte</span></td>
+            </tr>
+            <tr>
+              <th scope="row">#EX-1011</th>
+              <td>Torneamento — eixo em aço carbono</td>
+              <td>14/04/2026</td>
+              <td>05/06/2026</td>
+              <td><span class="status-badge status-concluido">Concluído</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-layout">
+      <div class="footer-brand">
+        <div class="logo"><img src="../assets/logo/logo-branca.png" alt="BML Equipamentos" width="180" height="100"></div>
+        <p class="footer-address">
+          Rua B, S/N, BR 476 – KM 202, Passa Dois, Parque Industrial<br>
+          CEP 83.751-244 — Lapa, Paraná — Brasil
+        </p>
+        <div class="footer-map">
+          <iframe src="https://maps.google.com/maps?q=BML%20Equipamentos%2CLapa&t=m&z=16&output=embed&iwloc=near" title="Mapa de localização da BML Equipamentos em Lapa, Paraná" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+      <nav class="footer-nav" aria-label="Links do rodapé — institucional">
+        <a href="../sobre.html">Sobre a Empresa</a>
+        <a href="../setores.html">Setores Atendidos</a>
+        <a href="../produtos-servicos.html">Produtos e Serviços</a>
+        <a href="../diferenciais.html">Diferenciais</a>
+        <a href="../novidades.html">Novidades</a>
+      </nav>
+      <nav class="footer-nav" aria-label="Links do rodapé — atendimento">
+        <a href="../contato.html">Contato</a>
+        <a href="../trabalhe-conosco.html">Trabalhe Conosco</a>
+        <a href="index.html">Área do Cliente</a>
+        <a href="../politica-qualidade.html">Política de Qualidade</a>
+        <a href="../ouvidoria.html">Ouvidoria</a>
+      </nav>
+    </div>
+    <p class="footer-bottom">© 2025 BML Equipamentos. Todos os direitos reservados. Lapa – Paraná – Brasil.</p>
+  </div>
+</footer>
+
+<script src="../assets/script.js" defer></script>
+</body>
+</html>
